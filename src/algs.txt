@@ -1,0 +1,10 @@
+# Deneyde koşulacak algoritmalar (her satıra bir tane). Yeni satır eklenince run_loop onları da koşar.
+HO
+FHO
+EBOHO
+MEHO
+IHOA
+IHO_LI
+MSHO
+ROHO
+ICOHO
